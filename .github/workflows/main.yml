@@ -18,7 +18,8 @@ jobs:
             python: '3.9'
           - os: ubuntu-latest
             python: '3.15'
-          - os: macos-latest
+          # Keep macOS coverage on the Intel pool while hosted ARM64 capacity is limited.
+          - os: macos-26-intel
             python: '3.13'
           - os: windows-latest
             python: '3.13'
