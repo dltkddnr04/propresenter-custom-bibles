@@ -1,0 +1,67 @@
+순번	DBL 코드	KRV 권명	ASV 짧은 이름	ASV 약칭	ASV 긴 이름	BBE 권명	CUV 권명	장 수	KRV 절 수	ASV 절 수	BBE 절 수	CUV 절 수
+1	GEN	창세기	Genesis	Gen.	The First Book of Moses, Commonly Called Genesis	Genesis	創 世 記	50	1533	1533	1533	1533
+2	EXO	출애굽기	Exodus	Ex.	The Second Book of Moses, Commonly Called Exodus	Exodus	出 埃 及 記	40	1213	1213	1213	1213
+3	LEV	레위기	Leviticus	Lev.	The Third Book of Moses, Commonly Called Leviticus	Leviticus	利 未 記	27	859	859	859	859
+4	NUM	민수기	Numbers	Num.	The Fourth Book of Moses, Commonly Called Numbers	Numbers	民 數 記	36	1288	1288	1288	1288
+5	DEU	신명기	Deuteronomy	Dt.	The Fifth Book of Moses, Commonly Called Deuteronomy	Deuteronomy	申 命 記	34	959	959	959	959
+6	JOS	여호수아	Joshua	Josh.	The Book of Joshua	Joshua	約 書 亞 記	24	658	658	658	658
+7	JDG	사사기	Judges	Judg.	The Book of Judges	Judges	士 師 記	21	618	618	618	618
+8	RUT	룻기	Ruth	Ruth	The Book of Ruth	Ruth	路 得 記	4	85	85	85	85
+9	1SA	사무엘상	1 Samuel	1 S.	The First Book of Samuel	I Samuel	撒 母 耳 記 上	31	810	810	810	810
+10	2SA	사무엘하	2 Samuel	2 S.	The Second Book of Samuel	II Samuel	撒 母 耳 記 下	24	695	695	695	695
+11	1KI	열왕기상	1 Kings	1 K.	The First Book of the Kings	I Kings	列 王 紀 上	22	816	816	816	816
+12	2KI	열왕기하	2 Kings	2 K.	The Second Book of the Kings	II Kings	列 王 紀 下	25	719	719	719	719
+13	1CH	역대상	1 Chronicles	1 Chr.	The First Book of the Chronicles	I Chronicles	歷 代 志 上	29	942	942	942	942
+14	2CH	역대하	2 Chronicles	2 Chr.	The Second Book of the Chronicles	II Chronicles	歷 代 志 下	36	822	822	822	822
+15	EZR	에스라	Ezra	Ezra	The Book of Ezra	Ezra	以 斯 拉 記	10	280	280	280	280
+16	NEH	느헤미야	Nehemiah	Neh.	The Book of Nehemiah	Nehemiah	尼 希 米 記	13	406	406	406	406
+17	EST	에스더	Esther	Esth.	The Book of Esther	Esther	以 斯 帖 記	10	167	167	167	167
+18	JOB	욥기	Job	Job	The Book of Job	Job	約 伯 記	42	1070	1070	1070	1070
+19	PSA	시편	Psalms	Ps.	The Psalms	Psalms	詩 篇	150	2461	2461	2461	2461
+20	PRO	잠언	Proverbs	Prov.	The Proverbs	Proverbs	箴 言	31	915	915	915	915
+21	ECC	전도서	Ecclesiastes	Eccl.	Ecclesiastes or, The Preacher	Ecclesiastes	傳 道 書	12	222	222	222	222
+22	SNG	아가	Song of Solomon	S. S.	THE SONG OF SOLOMON	Song of Solomon	雅 歌	8	118	117	117	117
+23	ISA	이사야	Isaiah	Is.	The Book of Isaiah	Isaiah	以 賽 亞 書	66	1292	1292	1292	1292
+24	JER	예레미야	Jeremiah	Jer.	The Book of Jeremiah	Jeremiah	耶 利 米 書	52	1364	1364	1364	1364
+25	LAM	예레미야애가	Lamentations	Lam.	The Lamentations of Jeremiah	Lamentations	耶 利 米 哀 歌	5	154	154	154	154
+26	EZK	에스겔	Ezekiel	Ezek.	The Book of Ezekiel	Ezekiel	以 西 結 書	48	1273	1273	1273	1273
+27	DAN	다니엘	Daniel	Dan.	The Book of Daniel	Daniel	但 以 理 書	12	357	357	357	357
+28	HOS	호세아	Hosea	Hos.	The Book of Hosea	Hosea	何 西 阿 書	14	197	197	197	197
+29	JOL	요엘	Joel	Joel	The Book of Joel	Joel	約 珥 書	3	73	73	73	73
+30	AMO	아모스	Amos	Am.	The Book of Amos	Amos	阿 摩 司 書	9	146	146	146	146
+31	OBA	오바댜	Obadiah	Obad.	The Book of Obadiah	Obadiah	俄 巴 底 亞 書	1	21	21	21	21
+32	JON	요나	Jonah	Jon.	The Book of Jonah	Jonah	約 拿 書	4	48	48	48	48
+33	MIC	미가	Micah	Mic.	The Book of Micah	Micah	彌 迦 書	7	105	105	105	105
+34	NAM	나훔	Nahum	Nah.	The Book of Nahum	Nahum	那 鴻 書	3	47	47	47	47
+35	HAB	하박국	Habakkuk	Hab.	The Book of Habakkuk	Habakkuk	哈 巴 谷 書	3	56	56	56	56
+36	ZEP	스바냐	Zephaniah	Zeph.	The Book of Zephaniah	Zephaniah	西 番 雅 書	3	53	53	53	53
+37	HAG	학개	Haggai	Hag.	The Book of Haggai	Haggai	哈 該 書	2	38	38	38	38
+38	ZEC	스가랴	Zechariah	Zech.	The Book of Zechariah	Zechariah	撒 迦 利 亞 書	14	211	211	211	211
+39	MAL	말라기	Malachi	Mal.	The Book of Malachi	Malachi	瑪 拉 基 書	4	55	55	55	55
+40	MAT	마태복음	Matthew	Mt.	The Gospel According to Matthew	Matthew	馬 太 福 音	28	1071	1071	1071	1071
+41	MRK	마가복음	Mark	Mk.	The Gospel According to Mark	Mark	馬 可 福 音	16	678	678	678	678
+42	LUK	누가복음	Luke	Lk.	The Gospel According to Luke	Luke	路 加 福 音	24	1151	1151	1151	1151
+43	JHN	요한복음	John	Jn.	The Gospel According to John	John	約 翰 福 音	21	879	879	879	879
+44	ACT	사도행전	Acts	Acts	The Acts	Acts	使 徒 行 傳	28	1007	1007	1007	1007
+45	ROM	로마서	Romans	Rom.	The Epistle of Paul to the Romans	Romans	羅 馬 書	16	433	433	433	433
+46	1CO	고린도전서	1 Corinthians	1 Cor.	The First Epistle of Paul to the Corinthians	I Corinthians	哥 林 多 前 書	16	437	437	437	437
+47	2CO	고린도후서	2 Corinthians	2 Cor.	The Second Epistle of Paul to the Corinthians	II Corinthians	哥 林 多 後 書	13	256	257	257	257
+48	GAL	갈라디아서	Galatians	Gal.	The Epistle of Paul to the Galatians	Galatians	加 拉 太 書	6	149	149	149	149
+49	EPH	에베소서	Ephesians	Eph.	The Epistle of Paul to the Ephesians	Ephesians	以 弗 所 書	6	155	155	155	155
+50	PHP	빌립보서	Philippians	Phil.	The Epistle of Paul to the Philippians	Philippians	腓 立 比 書	4	104	104	104	104
+51	COL	골로새서	Colossians	Col.	The Epistle of Paul to the Colossians	Colossians	歌 羅 西 書	4	95	95	95	95
+52	1TH	데살로니가전서	1 Thessalonians	1 Th.	The First Epistle of Paul to the Thessalonians	I Thessalonians	帖 撒 羅 尼 迦 前 書	5	89	89	89	89
+53	2TH	데살로니가후서	2 Thessalonians	2 Th.	The Second Epistle of Paul to the Thessalonians	II Thessalonians	帖 撒 羅 尼 迦 後 書	3	47	47	47	47
+54	1TI	디모데전서	1 Timothy	1 Tim.	The First Epistle of Paul to Timothy	I Timothy	提 摩 太 前 書	6	113	113	113	113
+55	2TI	디모데후서	2 Timothy	2 Tim.	The Second Epistle of Paul to Timothy	II Timothy	提 摩 太 後 書	4	83	83	83	83
+56	TIT	디도서	Titus	Tit.	The Epistle of Paul to Titus	Titus	提 多 書	3	46	46	46	46
+57	PHM	빌레몬서	Philemon	Philem.	The Epistle of Paul to Philemon	Philemon	腓 利 門 書	1	25	25	25	25
+58	HEB	히브리서	Hebrews	Heb.	The Epistle to the Hebrews	Hebrews	希 伯 來 書	13	303	303	303	303
+59	JAS	야고보서	James	Jas.	The Epistle of James	James	雅 各 書	5	108	108	108	108
+60	1PE	베드로전서	1 Peter	1 Pet.	The First Epistle of Peter	I Peter	彼 得 前 書	5	105	105	105	105
+61	2PE	베드로후서	2 Peter	2 Pet.	The Second Epistle of Peter	II Peter	彼 得 後 書	3	61	61	61	61
+62	1JN	요한일서	1 John	1 Jn.	The First Epistle of John	I John	約 翰 一 書	5	105	105	105	105
+63	2JN	요한2서	2 John	2 Jn.	The Second Epistle of John	II John	約 翰 二 書	1	13	13	13	13
+64	3JN	요한3서	3 John	3 Jn.	The Third Epistle of John	III John	約 翰 三 書	1	15	14	14	14
+65	JUD	유다서	Jude	Jude	The Epistle of Jude	Jude	猶 大 書	1	25	25	25	25
+66	REV	요한계시록	Revelation	Rev.	The Revelation of John	Revelation of John	啟 示 錄	22	404	404	404	404

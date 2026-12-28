@@ -1,0 +1,38 @@
+# Local sources, generated content and working files
+/local/
+/output/
+/download/
+/Chapters/
+*.rvbible
+!/examples/custom-codes.rvbible
+*.usx
+*.vrs
+*.sqlite
+*.sqlite3
+*.db
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Machine-specific files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+.codex/
+.agents/
+.aws/
